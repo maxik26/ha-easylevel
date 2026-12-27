@@ -1,0 +1,94 @@
+{
+  "config": {
+    "step": {
+      "confirm": {
+        "description": "Add the EasyLevel tilt sensor?\n\nClose the EasyLevel app on all phones first. The sensor can only be connected to one device at a time."
+      },
+      "user": {
+        "data": {
+          "address": "Device"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "The sensor is already set up.",
+      "no_devices_found": "No EasyLevel sensor found. Is the EasyLevel app closed on all phones?"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "rotation": "Mounting"
+        },
+        "data_description": {
+          "rotation": "Change this if side-to-side and front-to-back are swapped, or if the wrong side is shown as higher."
+        }
+      }
+    }
+  },
+  "selector": {
+    "rotation": {
+      "options": {
+        "0": "Default",
+        "90": "Rotated by 90°",
+        "180": "Rotated by 180°",
+        "270": "Rotated by 270°"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "leveling": {
+        "name": "Leveling",
+        "state": {
+          "level": "Level",
+          "raise_front": "Raise the front",
+          "raise_rear": "Raise the rear",
+          "raise_left": "Raise the left side",
+          "raise_right": "Raise the right side",
+          "raise_front_left": "Raise the front left",
+          "raise_front_right": "Raise the front right",
+          "raise_rear_left": "Raise the rear left",
+          "raise_rear_right": "Raise the rear right"
+        }
+      },
+      "roll": {
+        "name": "Tilt side to side"
+      },
+      "pitch": {
+        "name": "Tilt front to back"
+      },
+      "battery": {
+        "name": "Battery"
+      },
+      "temperature": {
+        "name": "Temperature"
+      }
+    },
+    "switch": {
+      "live": {
+        "name": "Live measurement"
+      }
+    },
+    "button": {
+      "set_level": {
+        "name": "Save current position as level"
+      }
+    }
+  },
+  "exceptions": {
+    "out_of_range": {
+      "message": "The EasyLevel sensor is out of range."
+    },
+    "unreachable": {
+      "message": "The EasyLevel sensor does not respond: {error}"
+    },
+    "unknown_data": {
+      "message": "The EasyLevel sensor sends data that this integration does not know."
+    },
+    "no_data": {
+      "message": "The EasyLevel sensor did not send any measurements."
+    }
+  }
+}

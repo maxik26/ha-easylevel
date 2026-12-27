@@ -1,0 +1,94 @@
+{
+  "config": {
+    "step": {
+      "confirm": {
+        "description": "EasyLevel-Neigungssensor hinzufügen?\n\nSchließe vorher die EasyLevel-App auf allen Handys. Der Sensor kann immer nur mit einem Gerät verbunden sein."
+      },
+      "user": {
+        "data": {
+          "address": "Gerät"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Der Sensor ist schon eingerichtet.",
+      "no_devices_found": "Kein EasyLevel-Sensor gefunden. Ist die EasyLevel-App auf allen Handys geschlossen?"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "rotation": "Einbaulage"
+        },
+        "data_description": {
+          "rotation": "Ändern, wenn quer und längs vertauscht sind oder die falsche Seite höher angezeigt wird."
+        }
+      }
+    }
+  },
+  "selector": {
+    "rotation": {
+      "options": {
+        "0": "Standard",
+        "90": "90° gedreht",
+        "180": "180° gedreht",
+        "270": "270° gedreht"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "leveling": {
+        "name": "Ausrichtung",
+        "state": {
+          "level": "Steht gerade",
+          "raise_front": "Vorne anheben",
+          "raise_rear": "Hinten anheben",
+          "raise_left": "Links anheben",
+          "raise_right": "Rechts anheben",
+          "raise_front_left": "Vorne links anheben",
+          "raise_front_right": "Vorne rechts anheben",
+          "raise_rear_left": "Hinten links anheben",
+          "raise_rear_right": "Hinten rechts anheben"
+        }
+      },
+      "roll": {
+        "name": "Neigung quer"
+      },
+      "pitch": {
+        "name": "Neigung längs"
+      },
+      "battery": {
+        "name": "Batterie"
+      },
+      "temperature": {
+        "name": "Temperatur"
+      }
+    },
+    "switch": {
+      "live": {
+        "name": "Live messen"
+      }
+    },
+    "button": {
+      "set_level": {
+        "name": "Jetzt als waagerecht speichern"
+      }
+    }
+  },
+  "exceptions": {
+    "out_of_range": {
+      "message": "Der EasyLevel-Sensor ist nicht in Reichweite."
+    },
+    "unreachable": {
+      "message": "Der EasyLevel-Sensor antwortet nicht: {error}"
+    },
+    "unknown_data": {
+      "message": "Der EasyLevel-Sensor schickt Daten, die diese Integration nicht kennt."
+    },
+    "no_data": {
+      "message": "Der EasyLevel-Sensor hat keine Messwerte geschickt."
+    }
+  }
+}
